@@ -1,0 +1,10 @@
+
+.backgroundImg{
+  background-image: url("../assets/heroImg.jpg");
+  width: 100dvw;
+  height: 50dvh;
+  background-position: center center;
+  background-size:cover;
+  background-repeat: no-repeat;
+  /* border: solid yellow; */
+}

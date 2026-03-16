@@ -1,0 +1,36 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+nav{
+  border: solid;
+  display: flex;
+  justify-content: space-between;
+  background-color: white;
+  align-items: center;
+  color:black;
+  padding: 5px 100px;
+  position: sticky;
+  width: 100vw;
+}
+ul{
+  list-style: none;
+  display: flex;
+  align-items: center;
+  gap: 30px;
+  justify-content: space-between;
+}
+ul li {
+  font-size: 22px;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  font-weight:bold;
+}
+li.active{
+  color:rgb(148, 77, 50)
+}
+li:hover{
+  color:rgb(148, 77, 50)
+
+}
